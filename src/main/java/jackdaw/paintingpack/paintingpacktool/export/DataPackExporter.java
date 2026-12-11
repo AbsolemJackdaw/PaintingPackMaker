@@ -9,6 +9,7 @@ import jackdaw.paintingpack.paintingpacktool.util.McVersions;
 import java.io.*;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.Arrays;
 import java.util.List;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipOutputStream;
@@ -115,11 +116,13 @@ public class DataPackExporter {
 
     private JsonObject mcMetaContent() {
         JsonObject content = new JsonObject();
-        JsonObject arrayContent = new JsonObject();
-        arrayContent.addProperty("min_inclusive", 16);
-        arrayContent.addProperty("max_inclusive", 1048576);
+        var jarray = new JsonArray(2);
+        jarray.add(16);
+        jarray.add(1048576);
         content.addProperty("pack_format", McVersions.getPackVersion(controller.mcVersion.getValue()));
-        content.add("supported_formats", arrayContent);
+        content.addProperty("min_format", jarray.get(0).getAsInt());
+        content.addProperty("max_format", jarray.get(1).getAsInt());
+        content.add("supported_formats", jarray);
         content.addProperty("description", "Painting Pack made with Painting Pack Maker!");
         return content;
     }

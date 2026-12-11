@@ -5,12 +5,18 @@ If you enjoy my mods and software, please feel free to drop an appreciation gift
 
 ### Downloads  
 
-- [PPM v1.0.8 .exe](https://github.com/AbsolemJackdaw/PaintingPackMaker/releases/download/1.0.8/PPM.exe)
-- [PPM v1.0.8 .jar](https://github.com/AbsolemJackdaw/PaintingPackMaker/releases/download/1.0.8/PPM.jar)
+- [PPM v1.0.11 .exe](https://github.com/AbsolemJackdaw/PaintingPackMaker/releases/download/1.0.11/PPM.exe)
+- [PPM v1.0.11 .jar](https://github.com/AbsolemJackdaw/PaintingPackMaker/releases/download/1.0.11/PPM.jar)
 
 <details>
 <summary>older versions</summary>
 
+- [PPM v1.0.10 .exe](https://github.com/AbsolemJackdaw/PaintingPackMaker/releases/download/1.0.10/PPM.exe)
+- [PPM v1.0.10 .jar](https://github.com/AbsolemJackdaw/PaintingPackMaker/releases/download/1.0.10/PPM.jar)
+- [PPM v1.0.9 .exe](https://github.com/AbsolemJackdaw/PaintingPackMaker/releases/download/1.0.9/PPM.exe)
+- [PPM v1.0.9 .jar](https://github.com/AbsolemJackdaw/PaintingPackMaker/releases/download/1.0.9/PPM.jar)
+- [PPM v1.0.8 .exe](https://github.com/AbsolemJackdaw/PaintingPackMaker/releases/download/1.0.8/PPM.exe)
+- [PPM v1.0.8 .jar](https://github.com/AbsolemJackdaw/PaintingPackMaker/releases/download/1.0.8/PPM.jar)
 - [PPM v1.0.7 .exe](https://github.com/AbsolemJackdaw/PaintingPackMaker/releases/download/1.0.7/PPM.exe)
 - [PPM v1.0.7 .jar](https://github.com/AbsolemJackdaw/PaintingPackMaker/releases/download/1.0.7/PPM.jar)
 - [PPM v1.0.6 .exe](https://github.com/AbsolemJackdaw/PaintingPackMaker/releases/download/1.0.6/PPM.exe)
