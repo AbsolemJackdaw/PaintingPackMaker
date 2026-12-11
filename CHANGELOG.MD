@@ -1,5 +1,9 @@
-## [1.0.11]
+## [1.0.12]
 - fix pack mcmeta output
+  
+## [1.0.11]
+- add min_format and max_format to pack.mcmeta
+
 
 ## [1.0.10]
 - add language files
